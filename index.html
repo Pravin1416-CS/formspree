@@ -1,63 +1,66 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <style>
-    /* Center the form on the page */
-    body {
-      margin: 0;
-      height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    /* Form styling */
-    form {
-      width: 350px;
-      padding: 30px;
-      border: 1px solid #ccc;
-      text-align: center;
-    }
-
-    /* Center elements vertically inside form */
-    .form-content {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 20px;
-    }
-
-    /* Bigger search box */
-    input[type="search"] {
-      width: 100%;
-      padding: 15px;
-      font-size: 18px;
-    }
-
-    button {
-      padding: 12px 25px;
-      font-size: 16px;
-      cursor: pointer;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <title>Login Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .login-box {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            width: 300px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .login-box h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .login-box input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .login-box button {
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .login-box button:hover {
+            background: #0056b3;
+        }
+    </style>
 </head>
 <body>
 
-  <form action="https://formspree.io/f/xxxxabcd" method="POST">
-    <div class="form-content">
-      <label for="search">Search</label>
+    <form class="login-box" action="https://formspree.io/f/mdazlqqw" method="POST">
+        <h2>Login</h2>
 
-      <input
-        type="search"
-        id="search"
-        name="search_query"
-        placeholder="Search here..."
-        required
-      >
+        <input type="text" name="username" placeholder="Username" required>
 
-      <button type="submit">Submit</button>
-    </div>
-  </form>
+        <input type="password" name="password" placeholder="Password" required>
+
+        <!-- Optional: helps identify the form -->
+        <input type="hidden" name="_subject" value="New Login Submission">
+
+        <button type="submit">Login</button>
+    </form>
 
 </body>
 </html>
