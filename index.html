@@ -1,16 +1,42 @@
-<!-- modify this form HTML and place wherever you want your form -->
-<form
-  action="https://formspree.io/f/xkobvpov"
-  method="POST"
->
-  <label>
-    Your email:
-    <input type="email" name="email">
-  </label>
-  <label>
-    Your message:
-    <textarea name="message"></textarea>
-  </label>
-  <!-- your other form fields go here -->
-  <button type="submit">Send</button>
-</form>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Search Box Form</title>
+  <style>
+    .search-form {
+      display: flex;
+      justify-content: center;
+      margin-top: 50px;
+    }
+
+    .search-form input[type="search"] {
+      width: 250px;
+      padding: 10px;
+      font-size: 16px;
+    }
+
+    .search-form button {
+      padding: 10px 15px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <form 
+    class="search-form"
+    action="https://formspree.io/f/YOUR_FORM_ID"
+    method="POST"
+  >
+    <input
+      type="search"
+      name="search"
+      placeholder="Search here..."
+      required
+    >
+    <button type="submit">🔍</button>
+  </form>
+
+</body>
+</html>
